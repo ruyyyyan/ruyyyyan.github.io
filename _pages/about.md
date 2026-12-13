@@ -459,6 +459,34 @@ redirect_from:
 
 </div>
 
+<!-- Section: Previous Research (Prior to Ph.D.) -->
+<div style="display: flex; justify-content: space-between; align-items: center; margin: 2em 0 1em 0;">
+  <h2 style="margin: 0; font-size: 1.35em; display: flex; align-items: center; gap: 8px;">
+    <i class="fas fa-book-open" style="color: #2b547e; font-size: 0.9em;"></i> Previous Research
+  </h2>
+  <span style="font-size: 0.74em; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--global-text-color-light); background: rgba(0,0,0,0.04); padding: 3px 10px; border-radius: 12px;">M.S. &amp; earlier</span>
+</div>
+
+<div style="padding: 1.25em 1.4em; margin-bottom: 2em; border: 1px solid var(--global-border-color); border-left: 3px solid #4a6984; border-radius: 10px; background: rgba(0,0,0,0.012);">
+  <p style="margin: 0 0 0.9em 0; font-size: 0.92em; line-height: 1.7; color: var(--global-text-color);">
+    Before turning to ferroelectrics, I studied strongly correlated electron systems and the low-energy electronic structure of cuprates and infinite-layer nickelates. Using multiorbital impurity calculations and determinant quantum Monte Carlo (DQMC), this work examined how orbital hybridization, Coulomb interactions, charge-transfer energy, and doping shape the Zhang&ndash;Rice singlet picture and the competing magnetic correlations.
+  </p>
+  <p style="margin: 0 0 1em 0; font-size: 0.92em; line-height: 1.7; color: var(--global-text-color);">
+    Key findings include the sensitivity of Zhang&ndash;Rice singlets to anisotropic <i>d</i>&ndash;<i>p</i> hybridization, numerical support for local hole clustering around a 4&times;4 CuO<sub>2</sub> supercell, pseudogap weakening at large charge-transfer energy, and spectral signatures of a possible Zhang&ndash;Rice singlet breakdown in the heavily overdoped regime. A collaborative study on overdoped LSCO further motivated a proposed checkerboard-type Zhang&ndash;Rice configuration for the coexistence of itinerant and localized carriers.
+  </p>
+  <div style="display: flex; flex-wrap: wrap; gap: 6px;">
+    <span style="font-size: 0.72em; background: rgba(0,0,0,0.04); color: var(--global-text-color-light); padding: 3px 8px; border-radius: 4px;">#EmeryModel</span>
+    <span style="font-size: 0.72em; background: rgba(0,0,0,0.04); color: var(--global-text-color-light); padding: 3px 8px; border-radius: 4px;">#DQMC</span>
+    <span style="font-size: 0.72em; background: rgba(0,0,0,0.04); color: var(--global-text-color-light); padding: 3px 8px; border-radius: 4px;">#Cuprates</span>
+    <span style="font-size: 0.72em; background: rgba(0,0,0,0.04); color: var(--global-text-color-light); padding: 3px 8px; border-radius: 4px;">#Nickelates</span>
+  </div>
+  <div style="margin-top: 0.9em; padding-top: 0.85em; border-top: 1px dashed var(--global-border-color);">
+    <a href="{{ '/publications/' | relative_url }}" style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.84em; font-weight: 600; color: #2b547e; text-decoration: none;">
+      Full list of five publications &rarr;
+    </a>
+  </div>
+</div>
+
 <!-- Section: Education & Experience (Timeline) -->
 <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin: 2em 0 1em 0;">
   <h2 style="margin: 0; font-size: 1.35em; display: flex; align-items: center; gap: 8px;">
