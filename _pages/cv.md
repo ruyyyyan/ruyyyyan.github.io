@@ -29,7 +29,7 @@ Honors & Awards
 Research Interests
 ======
 * Ferroelectric physics and 2D sliding ferroelectricity
-* Topological chaos and nonlinear dynamics in PTO/STO superlattices and low-dimensional systems
+* Chaotic and nonlinear dynamics in low-dimensional ferroelectric systems
 * First-principles calculations (DFT) and effective Hamiltonian methods
 * Strongly correlated electron systems and superconductivity
 
@@ -53,7 +53,7 @@ Professional Memberships
 Skills & Methodologies
 ======
 * **Theoretical & Computational Physics**: Density Functional Theory (DFT), First-principles calculations, Effective Hamiltonian construction, Nonlinear dynamics analysis
-* **Physics Topics**: Ferroelectrics & Superlattices (PTO/STO), 2D Materials, Topological Chaos, Strongly Correlated Systems, Superconducting physics
+* **Physics Topics**: Ferroelectrics, 2D Sliding Ferroelectrics, Nonlinear Dynamics, Strongly Correlated Systems, Superconducting physics
 * **Scientific Computing & Tools**: Python, Linux / Bash, Git, High-Performance Computing (HPC) clusters
 
 </div>

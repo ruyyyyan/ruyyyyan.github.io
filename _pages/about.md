@@ -22,7 +22,7 @@ redirect_from:
     I am a Ph.D. student in <b>Theoretical Physics</b> advised by <a href="https://web.suda.edu.cn/binxu19/index.html" target="_blank"><b>Prof. Bin XU</b></a> in the <a href="https://physics.suda.edu.cn/" target="_blank"><b>School of Physical Science and Technology</b></a> at <a href="https://eng.suda.edu.cn/" target="_blank"><b>Soochow University</b></a>.
   </p>
   <p>
-    My research lies in computational condensed matter and theoretical physics. For my doctoral work under <a href="https://web.suda.edu.cn/binxu19/index.html" target="_blank"><b>Prof. Bin XU</b></a>, I study <b>ferroelectric physics</b> via <b>first-principles (<i>ab initio</i>) calculations</b> and <b>effective Hamiltonian methods</b>, focusing on <b>chaotic and nonlinear dynamics in two-dimensional (2D) sliding ferroelectrics</b> and emergent <b>topological chaos in PbTiO<sub>3</sub>/SrTiO<sub>3</sub> (PTO/STO) superlattices</b>. Previously, during my master's studies with <a href="https://physics.suda.edu.cn/a8/a7/c32869a567463/page.htm" target="_blank"><b>Prof. Mi JIANG</b></a>, I investigated <b>strongly correlated electron systems</b> and <b>high-<i>T</i><sub>c</sub> superconductivity</b>.
+    My research lies in computational condensed matter and theoretical physics. For my doctoral work under <a href="https://web.suda.edu.cn/binxu19/index.html" target="_blank"><b>Prof. Bin XU</b></a>, I study <b>ferroelectric physics</b> via <b>first-principles (<i>ab initio</i>) calculations</b> and <b>effective Hamiltonian methods</b>, focusing on <b>chaotic and nonlinear dynamics in two-dimensional (2D) sliding ferroelectrics</b>. Previously, during my master's studies with <a href="https://physics.suda.edu.cn/a8/a7/c32869a567463/page.htm" target="_blank"><b>Prof. Mi JIANG</b></a>, I investigated <b>strongly correlated electron systems</b> and <b>high-<i>T</i><sub>c</sub> superconductivity</b>.
   </p>
   <div class="ac-hero__links">
     <a href="{{ '/publications/' | relative_url }}">Publications &rarr;</a>
@@ -52,7 +52,7 @@ redirect_from:
   <li class="ac-news__item">
     <span class="ac-news__date">2026</span>
     <span class="ac-news__text">
-      Exploring <b>chaotic and nonlinear dynamical behaviors</b> in 2D sliding ferroelectrics and emergent <b>topological chaos</b> in PbTiO<sub>3</sub>/SrTiO<sub>3</sub> (PTO/STO) superlattices.
+      Exploring <b>chaotic and nonlinear dynamical behaviors</b> in two-dimensional (2D) sliding ferroelectrics.
     </span>
   </li>
   <li class="ac-news__item">
@@ -317,18 +317,18 @@ redirect_from:
 <div class="ac-interests">
   <div class="ac-interests__card">
     <div>
-      <h3>Ferroelectric Physics &amp; Superlattices</h3>
-      <p>Sliding ferroelectricity, PbTiO<sub>3</sub>/SrTiO<sub>3</sub> (PTO/STO) superlattices, polarization switching, and topological polar textures (vortices, skyrmions, domain walls).</p>
+      <h3>Ferroelectric Physics</h3>
+      <p>Sliding ferroelectricity, polarization switching, domain walls, and low-dimensional ferroelectric phenomena.</p>
     </div>
-    <div class="ac-interests__meta">Sliding Ferroelectrics &middot; PTO/STO &middot; Polar Topologies</div>
+    <div class="ac-interests__meta">Sliding Ferroelectrics &middot; Polarization Switching &middot; 2D Materials</div>
   </div>
 
   <div class="ac-interests__card">
     <div>
-      <h3>Nonlinear Dynamics &amp; Topological Chaos</h3>
-      <p>Topological chaos, nonlinear bifurcations, and dynamical response of polar configurations in 2D sliding ferroelectrics and PTO/STO superlattice heterostructures.</p>
+      <h3>Nonlinear Dynamics &amp; Chaos</h3>
+      <p>Chaotic dynamics, nonlinear bifurcations, and dynamical response of polar configurations in two-dimensional sliding ferroelectrics.</p>
     </div>
-    <div class="ac-interests__meta">Topological Chaos &middot; Nonlinear Dynamics &middot; Superlattices</div>
+    <div class="ac-interests__meta">Chaos &middot; Nonlinear Dynamics &middot; Sliding Ferroelectrics</div>
   </div>
 
   <div class="ac-interests__card">
@@ -384,7 +384,7 @@ redirect_from:
       Soochow University &bull; Advisor: <a href="https://web.suda.edu.cn/binxu19/index.html" target="_blank">Prof. Bin XU</a>
     </div>
     <p class="ac-timeline__note">
-      Ferroelectric physics, first-principles calculations, effective Hamiltonian methods, nonlinear / chaotic dynamics in 2D sliding ferroelectrics, and topological chaos in PTO/STO superlattices.
+      Ferroelectric physics, first-principles calculations, effective Hamiltonian methods, and nonlinear / chaotic dynamics in 2D sliding ferroelectrics.
     </p>
   </div>
 
