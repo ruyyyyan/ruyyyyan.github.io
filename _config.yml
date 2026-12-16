@@ -110,8 +110,8 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :
-og_description           :
+og_image                 : "suda-campus.jpg"
+og_description           : "Ph.D. Student in Theoretical Physics at Soochow University — Ferroelectrics, Topological Chaos, and Strongly Correlated Systems."
 
 social:
   type                   : Person

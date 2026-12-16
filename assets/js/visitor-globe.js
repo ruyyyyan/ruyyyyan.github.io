@@ -163,8 +163,8 @@
         var placeText = loc.city;
         if (loc.country && loc.country !== loc.city) placeText += ', ' + loc.country;
         badge.innerHTML = '<span style="width:7px;height:7px;border-radius:50%;background:#10b981;display:inline-block;box-shadow:0 0 6px #10b981;"></span> Live from: <b>' + placeText + '</b>';
-        badge.style.color = '#059669';
-        badge.style.background = 'rgba(16, 185, 129, 0.12)';
+        badge.style.color = 'var(--ac-live-text, #059669)';
+        badge.style.background = 'var(--ac-live-bg, rgba(16, 185, 129, 0.12))';
       }
 
       // Smoothly rotate globe to face visitor

@@ -5,32 +5,34 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
+<div class="ac-pub-intro">
+  Peer-reviewed journal articles in reverse chronological order. Full citation metrics are available on
+  {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar }}" target="_blank">Google Scholar</a>{% endif %}
+  {% if site.author.orcid %}and <a href="{{ site.author.orcid }}" target="_blank">ORCID</a>{% endif %}.
+</div>
+
+{% assign pubs_by_year = site.publications | sort: "date" | reverse | group_by_exp: "post", "post.date | date: '%Y'" %}
+{% for year_group in pubs_by_year %}
+  <h2 class="ac-pub-year">{{ year_group.name }}</h2>
+  <div class="ac-pub-list">
+    {% for post in year_group.items %}
+      {% assign venue_lower = post.venue | downcase %}
+      <article class="ac-pub-card" itemscope itemtype="http://schema.org/CreativeWork">
+        <div class="ac-pub-card__meta">
+          {% if venue_lower contains 'nature' %}
+            <span class="ac-badge ac-badge--nc">{{ post.venue }}</span>
+          {% else %}
+            <span class="ac-badge ac-badge--prb">{{ post.venue }}</span>
+          {% endif %}
+          <span class="ac-badge ac-badge--neutral">{{ post.date | date: "%b %Y" }}</span>
+        </div>
+        <h3 class="ac-pub-card__title" itemprop="headline">{{ post.title }}</h3>
+        {% if post.citation %}
+          <p class="ac-pub-card__citation">{{ post.citation }}</p>
+        {% endif %}
+      </article>
     {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+  </div>
+{% endfor %}

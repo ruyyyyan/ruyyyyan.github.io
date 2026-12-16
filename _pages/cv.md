@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+<div class="ac-cv-body" markdown="1">
+
 Education
 ======
 * **Ph.D. in Theoretical Physics**, School of Physical Science and Technology, Soochow University, 2026 - Present
@@ -53,3 +55,5 @@ Skills & Methodologies
 * **Theoretical & Computational Physics**: Density Functional Theory (DFT), First-principles calculations, Effective Hamiltonian construction, Nonlinear dynamics analysis
 * **Physics Topics**: Ferroelectrics & Superlattices (PTO/STO), 2D Materials, Topological Chaos, Strongly Correlated Systems, Superconducting physics
 * **Scientific Computing & Tools**: Python, Linux / Bash, Git, High-Performance Computing (HPC) clusters
+
+</div>
