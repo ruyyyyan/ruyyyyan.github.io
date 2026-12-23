@@ -31,38 +31,6 @@ redirect_from:
   </div>
 </div>
 
-<!-- Section: Recent News -->
-<div class="ac-section-head">
-  <h2>Recent News</h2>
-</div>
-
-<ul class="ac-news">
-  <li class="ac-news__item">
-    <span class="ac-news__date">Nov 2026</span>
-    <span class="ac-news__text">
-      Attended <b>The 2nd Workshop on Materials Simulation Software and Applications (MSSA 2026)</b> hosted by Fudan University in Shanghai, China (Nov 22–24, 2026).
-    </span>
-  </li>
-  <li class="ac-news__item">
-    <span class="ac-news__date">Sep 2026</span>
-    <span class="ac-news__text">
-      Our paper <i>"Checkerboard-type Zhang-Rice states in overdoped cuprate superconductors"</i> was published in <b><i>Nature Communications</i></b>. <a href="https://doi.org/10.1038/s41467-026-77985-0" target="_blank">[DOI]</a>
-    </span>
-  </li>
-  <li class="ac-news__item">
-    <span class="ac-news__date">2026</span>
-    <span class="ac-news__text">
-      Exploring <b>chaotic and nonlinear dynamical behaviors</b> in two-dimensional (2D) sliding ferroelectrics.
-    </span>
-  </li>
-  <li class="ac-news__item">
-    <span class="ac-news__date">2025</span>
-    <span class="ac-news__text">
-      Awarded the <b>National Scholarship for Graduate Students</b> by the Ministry of Education of China.
-    </span>
-  </li>
-</ul>
-
 <!-- Section: Featured Research -->
 <div class="ac-section-head">
   <h2>Featured Research</h2>
