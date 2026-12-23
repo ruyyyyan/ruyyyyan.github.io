@@ -120,6 +120,7 @@ redirect_from:
       <div class="ac-featured__badges">
         <span class="ac-badge ac-badge--nc">Nature Communications</span>
         <span class="ac-badge ac-badge--neutral">2026</span>
+        <span class="ac-badge ac-badge--neutral">Co-first Author</span>
         <span class="ac-badge ac-badge--neutral">Open Access</span>
       </div>
 
@@ -128,8 +129,8 @@ redirect_from:
       </h3>
 
       <p class="ac-featured__citation">
-        X. Liu, K. Han, <b>Y. Peng</b>, Y. Ning, J. Wu, Z. Luo, D. Zhou, Z. Zeng, Q. He, C. Cai, M. B. H. Breese, A. Ariando, C. S. Tang, G. A. Sawatzky, M. Jiang, and X. Yin.<br>
-        <i>Nature Communications</i>, 2026. DOI: <a href="https://doi.org/10.1038/s41467-026-77985-0" target="_blank">10.1038/s41467-026-77985-0</a>
+        X. Liu<sup>&dagger;</sup>, K. Han<sup>&dagger;</sup>, <b>Y. Peng<sup>&dagger;</sup></b>, Y. Ning<sup>&dagger;</sup>, J. Wu, Z. Luo, D. Zhou, Z. Zeng, Q. He, C. Cai, M. B. H. Breese, A. Ariando, C. S. Tang, G. A. Sawatzky, M. Jiang, and X. Yin.<br>
+        <i>Nature Communications</i>, 2026. DOI: <a href="https://doi.org/10.1038/s41467-026-77985-0" target="_blank">10.1038/s41467-026-77985-0</a> &middot; <sup>&dagger;</sup>Equal contribution
       </p>
 
       <div class="ac-featured__footer">
