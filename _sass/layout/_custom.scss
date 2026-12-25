@@ -210,58 +210,6 @@ html[data-theme="dark"] {
   }
 }
 
-/* Recent News — Editorial List */
-.ac-news {
-  display: flex;
-  flex-direction: column;
-  margin: 0 0 2em 0;
-  padding: 0;
-  list-style: none;
-
-  &__item {
-    display: grid;
-    grid-template-columns: 84px 1fr;
-    gap: 14px;
-    align-items: baseline;
-    padding: 10px 0;
-    border-bottom: 1px solid var(--global-border-color);
-
-    &:last-child {
-      border-bottom: none;
-    }
-
-    @media (max-width: 540px) {
-      grid-template-columns: 1fr;
-      gap: 4px;
-    }
-  }
-
-  &__date {
-    font-size: 0.78em;
-    font-weight: 700;
-    font-variant-numeric: tabular-nums;
-    letter-spacing: 0.03em;
-    text-transform: uppercase;
-    color: var(--ac-accent);
-  }
-
-  &__text {
-    font-size: 0.91em;
-    line-height: 1.58;
-    color: var(--global-text-color);
-
-    a {
-      font-weight: 600;
-      color: var(--ac-accent);
-      text-decoration: none;
-
-      &:hover {
-        text-decoration: underline;
-      }
-    }
-  }
-}
-
 /* Featured Research Card & Carousel */
 .ac-featured {
   outline: none;
@@ -531,10 +479,10 @@ html[data-theme="dark"] .ac-featured__cta {
   }
 }
 
-/* Research Interests — Minimal 2x2 Grid */
+/* Research Interests — Minimal 3-Column Grid */
 .ac-interests {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
   gap: 14px;
   margin-bottom: 2em;
 
@@ -700,79 +648,6 @@ html[data-theme="dark"] .ac-featured__cta {
     font-size: 0.84em;
     color: var(--global-text-color-light);
     line-height: 1.5;
-  }
-}
-
-/* Honors, Teaching & Memberships — Balanced 2-Column Layout */
-.ac-two-col {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-  gap: 16px;
-  align-items: start;
-  margin-bottom: 2.2em;
-
-  &__stack {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-  }
-}
-
-.ac-card {
-  padding: 1.15em 1.25em;
-  border: 1px solid var(--global-border-color);
-  border-radius: 8px;
-  background: var(--ac-surface);
-
-  &__title {
-    margin: 0 0 0.85em 0;
-    font-size: 0.96em;
-    font-weight: 700;
-    letter-spacing: 0.01em;
-    color: var(--global-text-color);
-  }
-
-  &__sub {
-    font-size: 0.82em;
-    color: var(--global-text-color-light);
-    margin-bottom: 0.75em;
-  }
-
-  &__list {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  &__row {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 10px;
-  }
-
-  &__row-main {
-    font-size: 0.88em;
-    font-weight: 600;
-    color: var(--global-text-color);
-    line-height: 1.4;
-  }
-
-  &__row-sub {
-    font-size: 0.8em;
-    color: var(--global-text-color-light);
-    margin-top: 2px;
-  }
-
-  &__year {
-    flex-shrink: 0;
-    font-size: 0.76em;
-    font-weight: 600;
-    font-variant-numeric: tabular-nums;
-    color: var(--ac-accent);
-    background: var(--ac-accent-soft);
-    padding: 2px 7px;
-    border-radius: 4px;
   }
 }
 

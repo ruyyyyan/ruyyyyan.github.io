@@ -281,6 +281,7 @@ redirect_from:
 <!-- Section: Research Interests -->
 <div class="ac-section-head">
   <h2>Research Interests</h2>
+  <span class="ac-section-head__meta">Current Ph.D. Focus</span>
 </div>
 
 <div class="ac-interests">
@@ -306,14 +307,6 @@ redirect_from:
       <p>Density functional theory (DFT) electronic structure calculations, effective Hamiltonian construction, and multiscale atomistic simulations.</p>
     </div>
     <div class="ac-interests__meta">DFT &middot; Effective Hamiltonian &middot; VASP</div>
-  </div>
-
-  <div class="ac-interests__card">
-    <div>
-      <h3>Correlated Electrons &amp; Superconductivity</h3>
-      <p>Many-body physics, electronic correlations, Zhang–Rice singlet states, and mechanisms of unconventional high-temperature superconductivity.</p>
-    </div>
-    <div class="ac-interests__meta">Cuprates &middot; DQMC &middot; High-<i>T</i><sub>c</sub></div>
   </div>
 </div>
 
@@ -378,72 +371,6 @@ redirect_from:
       <span class="ac-timeline__period">2020 – 2024</span>
     </div>
     <div class="ac-timeline__sub">Soochow University</div>
-  </div>
-</div>
-
-<!-- Section: Honors, Teaching & Memberships (Balanced 2-Column Layout) -->
-<div class="ac-section-head">
-  <h2>Honors, Teaching &amp; Memberships</h2>
-</div>
-
-<div class="ac-two-col">
-  <!-- Left Column: Honors & Awards -->
-  <div class="ac-card">
-    <h3 class="ac-card__title">Honors &amp; Awards</h3>
-    <div class="ac-card__list">
-      <div class="ac-card__row">
-        <div>
-          <div class="ac-card__row-main">National Scholarship for Graduate Students</div>
-          <div class="ac-card__row-sub">Ministry of Education of China</div>
-        </div>
-        <span class="ac-card__year">2025</span>
-      </div>
-      <div class="ac-card__row">
-        <div>
-          <div class="ac-card__row-main">Second-Class Graduate Academic Scholarship</div>
-          <div class="ac-card__row-sub">Soochow University</div>
-        </div>
-        <span class="ac-card__year">2024</span>
-      </div>
-      <div class="ac-card__row">
-        <div>
-          <div class="ac-card__row-main">National Encouragement Scholarship</div>
-          <div class="ac-card__row-sub">Department of Education of Jiangsu Province (2022–2023)</div>
-        </div>
-        <span class="ac-card__year">2023</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- Right Column: Teaching + Memberships (Balanced Height) -->
-  <div class="ac-two-col__stack">
-    <div class="ac-card">
-      <h3 class="ac-card__title">Teaching Experience</h3>
-      <div class="ac-card__sub">Teaching Assistant &bull; School of Physical Science and Technology, Soochow University</div>
-      <div class="ac-card__list">
-        <div class="ac-card__row">
-          <div>
-            <div class="ac-card__row-main">Electrodynamics</div>
-            <div class="ac-card__row-sub">2 sections</div>
-          </div>
-          <span class="ac-card__year">Spring 2025–2026</span>
-        </div>
-        <div class="ac-card__row">
-          <div>
-            <div class="ac-card__row-main">Quantum Mechanics</div>
-            <div class="ac-card__row-sub">2 sections</div>
-          </div>
-          <span class="ac-card__year">Fall 2024–2025</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="ac-card">
-      <h3 class="ac-card__title">Professional Memberships</h3>
-      <div class="ac-card__row-main">
-        Student Member, <a href="https://www.cps-net.org.cn/home/index/index_en.do" target="_blank">Chinese Physical Society (CPS)</a>
-      </div>
-    </div>
   </div>
 </div>
 
